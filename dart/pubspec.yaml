@@ -1,6 +1,6 @@
 name: apiverve_svgconverter
 description: "SVG Converter is an SVG to PNG API that transforms vector SVG files into raster image formats. Convert SVG logos, icons, and illustrations to PNG, JPG, or WebP for use in applications that don't support vector graphics."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/svgconverter?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/svgconverter-api/tree/main/dart
 

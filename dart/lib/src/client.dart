@@ -54,8 +54,8 @@ final _formatPatterns = {
 /// * [image] (required) - Upload an SVG file to convert
 /// * [outputFormat] (required) - Target format
 /// * [quality] - Output quality (applies to jpg/webp) [min: 1, max: 100]
-/// * [maxWidth] - Maximum width in pixels (maintains aspect ratio) [min: 1, max: 10000]
-/// * [maxHeight] - Maximum height in pixels (maintains aspect ratio) [min: 1, max: 10000]
+/// * [maxWidth] - Maximum width in pixels (maintains aspect ratio). The SVG is rendered sharp at up to this size, so it also enlarges a small logo or icon [min: 1, max: 10000]
+/// * [maxHeight] - Maximum height in pixels (maintains aspect ratio). The SVG is rendered sharp at up to this size, so it also enlarges a small logo or icon [min: 1, max: 10000]
 class SvgconverterClient {
   final String apiKey;
   final String baseUrl;
