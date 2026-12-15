@@ -44,14 +44,20 @@ paths:
           schema:
             type: integer
           required: false
-          description: Maximum width in pixels (maintains aspect ratio)
+          description: >-
+            Maximum width in pixels (maintains aspect ratio). The SVG is
+            rendered sharp at up to this size, so it also enlarges a small logo
+            or icon
           example: 1920
         - name: maxHeight
           in: query
           schema:
             type: integer
           required: false
-          description: Maximum height in pixels (maintains aspect ratio)
+          description: >-
+            Maximum height in pixels (maintains aspect ratio). The SVG is
+            rendered sharp at up to this size, so it also enlarges a small logo
+            or icon
           example: 1080
       responses:
         '200':
