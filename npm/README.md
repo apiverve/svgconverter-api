@@ -69,8 +69,8 @@ Pass additional parameters via `options.fields`:
 |-----------|------|-------------|
 | `outputFormat` | string | Target format *(required)* |
 | `quality` | integer | Output quality (applies to jpg/webp) |
-| `maxWidth` | integer | Maximum width in pixels (maintains aspect ratio) |
-| `maxHeight` | integer | Maximum height in pixels (maintains aspect ratio) |
+| `maxWidth` | integer | Maximum width in pixels (maintains aspect ratio). The SVG is rendered sharp at up to this size, so it also enlarges a small logo or icon |
+| `maxHeight` | integer | Maximum height in pixels (maintains aspect ratio). The SVG is rendered sharp at up to this size, so it also enlarges a small logo or icon |
 
 ```javascript
 api.executeWithFile('/path/to/file', {
