@@ -29,13 +29,13 @@ namespace APIVerve.API.SVGConverter
         public int? Quality { get; set; }
 
         /// <summary>
-        /// Maximum width in pixels (maintains aspect ratio)
+        /// Maximum width in pixels (maintains aspect ratio). The SVG is rendered sharp at up to this size, so it also enlarges a small logo or icon
         /// </summary>
         [JsonProperty("maxWidth")]
         public int? MaxWidth { get; set; }
 
         /// <summary>
-        /// Maximum height in pixels (maintains aspect ratio)
+        /// Maximum height in pixels (maintains aspect ratio). The SVG is rendered sharp at up to this size, so it also enlarges a small logo or icon
         /// </summary>
         [JsonProperty("maxHeight")]
         public int? MaxHeight { get; set; }
